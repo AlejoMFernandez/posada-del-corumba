@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Posada del Corumbá · Dúplex y monoambientes en La Paloma</title>
+<meta property="og:image" content="https://posada-del-corumba.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Corumbá es una ola: la ola del logo de la posada con un surfista adentro, sobre naranja">
+<meta property="og:title" content="Posada del Corumbá · La Paloma, Uruguay">
+<meta property="og:description" content="Dúplex y monoambientes a 150 m de Playa Serena. Mirá las noches libres.">
+<meta property="og:url" content="https://posada-del-corumba.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Posada del Corumbá">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://posada-del-corumba.vercel.app/img/og.jpg?v=1">
+<meta name="description" content="Apart hotel en Playa Serena, La Paloma (Rocha, Uruguay). Seis dúplex y cuatro monoambientes con cocina y parrillero, a 150 metros del mar. Reservá directo por WhatsApp.">
+<meta name="theme-color" content="#FF6600">
+<link rel="icon" href="img/iso.svg" type="image/svg+xml">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/sinintro/.test(location.search))d.classList.add('con-intro');})();
+</script>
+<link rel="preload" href="fonts/alegreya-sans-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hind-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kit/kit.css?v=1" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/corumba.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="ola-forma" d="M160 443C215 365 320 232 438 232C520 232 572 290 572 347C572 400 530 428 468 443C495 425 511 405 511 376C511 345 487 329 460 329C405 329 372 385 372 455C372 560 420 620 484 664C330 685 195 590 160 443Z"/>
+<symbol id="iso" viewBox="98 13 712 712"><circle cx="454" cy="369" r="356" fill="currentColor"/><use href="#ola-forma" fill="#fff"/></symbol>
+<clipPath id="ola-clip"><use href="#ola-forma"/></clipPath>
+</defs></svg>
+
+<!-- Intro: el sol del logo entra rodando y crece hasta ser el hero -->
+<div class="intro" id="intro" aria-hidden="true"><svg class="intro__sol"><use href="#iso"/></svg></div>
+
+<!-- Navegación: el sol rueda con el scroll -->
+<nav class="dock oculto" id="dock" aria-label="Accesos">
+  <button class="dock__menu" type="button" aria-label="Abrir menú" data-abre="menu"><svg class="dock__sol" aria-hidden="true"><use href="#iso"/></svg><span>Menú</span></button>
+  <a class="gota" href="#reservas" data-ir-reservar>Ver noches</a>
+</nav>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+  <button class="cerrar" type="button" aria-label="Cerrar" data-cierra>×</button>
+  <ul>
+    <li><a href="#reservas">Reservar</a></li>
+    <li><a href="#unidades">Dónde dormís</a></li>
+    <li><a href="#meses">Rocha, mes a mes</a></li>
+    <li><a href="#fotos">Fotos</a></li>
+    <li><a href="#llegar">Cómo llegar</a></li>
+  </ul>
+  <p class="menu__wa"><a href="https://wa.me/59899177061" target="_blank" rel="noopener">WhatsApp +598 99 177 061</a></p>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__ola" id="ola">
+    <svg class="hero__quieta" viewBox="140 212 452 476" role="img" aria-label="La ola del logo con un surfista corriendo la rompiente adentro">
+      <use class="hero__blanca" href="#ola-forma" fill="#fff"/>
+      <g clip-path="url(#ola-clip)"><image class="hero__foto" href="img/ola-s.webp" x="-144" y="205" width="833" height="555" preserveAspectRatio="xMidYMid slice"/></g>
+    </svg>
+    <canvas class="hero__viva" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero__barra">
+    <span class="hero__marca"><svg aria-hidden="true"><use href="#iso"/></svg>Posada del Corumbá</span>
+    <button class="gota gota--linea" type="button" data-abre="menu">Menú</button>
+  </div>
+  <h1 id="h1"><span class="renglon"><span>Corumbá es</span></span><span class="renglon"><span>una ola.</span></span></h1>
+  <div class="hero__txt">
+    <p class="hero__baja">Y rompe a 150 metros de tu puerta. <span class="solo-compu">Seis dúplex y cuatro monoambientes entre el bosque y Playa Serena.</span><span class="solo-celu">En Playa Serena, La Paloma.</span></p>
+    <a class="gota gota--grande" href="#reservas" data-ir-reservar>Ver noches libres</a>
+    <p class="hero__nota">9,3 en Booking · 135 comentarios</p>
+  </div>
+</section>
+
+<!-- ============ RESERVAS ============ -->
+<section class="res" id="reservas" aria-labelledby="t-res">
+  <h2 id="t-res" class="rv">¿Qué noches venís?</h2>
+  <div class="res__grid">
+    <div class="res__casas rv" data-res-casas role="group" aria-label="Elegí dónde dormir"></div>
+    <div class="res__cal rv" style="--d:.08s">
+      <p class="res__ayuda" data-res-ayuda aria-live="polite">Tocá el día que llegás</p>
+      <div class="cal" data-cal>
+        <div class="cal__nav">
+          <button type="button" class="cal__fl" data-cal-mes="-1" aria-label="Mes anterior">‹</button>
+          <div class="cal__tits" data-cal-tits aria-live="polite"></div>
+          <button type="button" class="cal__fl" data-cal-mes="1" aria-label="Mes siguiente">›</button>
+        </div>
+        <div class="cal__meses" data-cal-meses></div>
+        <p class="cal__ley">Tachadas, las noches ocupadas. La disponibilidad de esta demo es de ejemplo.</p>
+      </div>
+    </div>
+    <div class="cuenta rv" style="--d:.16s" aria-live="polite">
+      <h3 data-c-tit>Un dúplex</h3>
+      <p class="cuenta__fechas" data-c-fechas>Elegí llegada y salida</p>
+      <div class="cuenta__pers"><span id="l-pers">Personas</span><div class="paso" role="group" aria-labelledby="l-pers"><button type="button" data-pers="-1" aria-label="Una persona menos">−</button><output data-pers-n>2</output><button type="button" data-pers="1" aria-label="Una persona más">+</button></div></div>
+      <label class="cuenta__ropa"><input type="checkbox" data-ropa><span>Sumar ropa blanca, U$S 2,50 por persona y noche</span></label>
+      <div class="cuenta__filas" data-c-filas></div>
+      <button class="gota gota--grande" type="button" data-res-ir>Pedir por WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UNIDADES ============ -->
+<section class="unidades" id="unidades" aria-labelledby="t-uni">
+  <header class="cab">
+    <h2 id="t-uni" class="rv">Tres maneras de quedarte</h2>
+    <div class="filtro rv" role="group" aria-label="¿Cuántos son?"><span>¿Cuántos son?</span>
+      <button type="button" class="chip" data-cuantos="2" aria-pressed="false">2</button>
+      <button type="button" class="chip" data-cuantos="3" aria-pressed="false">3</button>
+      <button type="button" class="chip" data-cuantos="4" aria-pressed="false">4</button>
+      <button type="button" class="chip" data-cuantos="5" aria-pressed="false">5</button>
+    </div>
+  </header>
+  <div class="unidades__grid" data-unidades></div>
+  <p class="incluye rv"><b>En todas:</b> wifi, caja fuerte, dos reposeras y sombrilla para la playa, hamaca paraguaya, lugar para el auto, y cuna y silla de bebé si viajan con chicos.</p>
+</section>
+
+<!-- ============ A 150 METROS ============ -->
+<section class="cerca" id="cerca" aria-labelledby="t-cerca">
+  <div class="cerca__cielo">
+    <svg class="cerca__sol" aria-hidden="true"><use href="#iso"/></svg>
+    <div class="cerca__txt">
+      <h2 id="t-cerca" class="rv">A 150 metros<br>del mar.</h2>
+      <p class="rv" style="--d:.1s">Salís caminando con la reposera al hombro. La bajada es directa.</p>
+    </div>
+  </div>
+  <div class="cerca__tierra">
+    <div class="cerca__lienzo">
+      <img src="img/desde-arriba-l.webp" srcset="img/desde-arriba-s.webp 1000w, img/desde-arriba-l.webp 1600w" sizes="(max-width:767px) 760px, 100vw" alt="La posada entre los pinos, vista desde el aire, con Playa Serena al fondo" width="1600" height="712" loading="lazy" decoding="async">
+      <svg viewBox="0 0 1600 712" aria-hidden="true"><defs><mask id="m-camino"><path class="cerca__trazo" pathLength="1" d="M610 165C550 130 490 110 410 50" fill="none" stroke="#fff" stroke-width="30"/></mask></defs>
+        <path d="M610 165C550 130 490 110 410 50" mask="url(#m-camino)" fill="none" stroke="#FF6600" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 17"/>
+        <circle cx="610" cy="165" r="14" fill="#FF6600" stroke="#fff" stroke-width="4"/><circle class="cerca__llega" cx="410" cy="50" r="14" fill="#FF6600" stroke="#fff" stroke-width="4"/></svg>
+      <span class="cerca__metros">150 m</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WOW · ROCHA MES A MES ============ -->
+<section class="meses" id="meses" aria-labelledby="t-meses">
+  <header class="meses__cab">
+    <h2 id="t-meses">¿En qué mes venís?</h2>
+    <p class="meses__frase" aria-live="polite"><b data-mes-nombre></b> <span data-mes-frase></span></p>
+  </header>
+  <div class="mapa-r" data-mapa-r>
+    <svg class="mapa-r__compu" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true"><path class="mar" d="M0 430C120 410 200 395 300 340C380 295 440 260 540 272C640 284 680 320 800 308C900 298 960 290 1060 290C1140 290 1190 325 1260 320C1340 314 1380 240 1440 200V640H0Z"/><path class="costa" vector-effect="non-scaling-stroke" d="M0 430C120 410 200 395 300 340C380 295 440 260 540 272C640 284 680 320 800 308C900 298 960 290 1060 290C1140 290 1190 325 1260 320C1340 314 1380 240 1440 200"/><path class="mar" d="M60 150C120 120 260 130 300 180C330 220 290 270 210 270C130 270 20 240 60 150Z"/></svg>
+    <svg class="mapa-r__celu" viewBox="0 0 390 540" preserveAspectRatio="none" aria-hidden="true"><path class="mar" d="M200 0C260 60 270 110 240 170C205 240 110 270 130 350C150 430 270 440 260 540H390V0Z"/><path class="costa" vector-effect="non-scaling-stroke" d="M200 0C260 60 270 110 240 170C205 240 110 270 130 350C150 430 270 440 260 540"/></svg>
+    <span class="aca"><svg aria-hidden="true"><use href="#iso"/></svg>Estás<br>acá</span>
+    <div data-lugares></div>
+  </div>
+  <div class="meses__barra">
+    <div class="meses__tira" role="group" aria-label="Elegí el mes" data-meses></div>
+    <button class="gota" type="button" data-mes-ir></button>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="galeria" id="fotos" aria-labelledby="t-fotos">
+  <h2 id="t-fotos" class="rv">Mirá todo antes de venir</h2>
+  <div class="chips rv" role="tablist" aria-label="Lugares" data-cats></div>
+  <div class="mosaico" data-mosaico></div>
+</section>
+
+<!-- ============ CÓMO LLEGAR ============ -->
+<section class="llegar" id="llegar" aria-labelledby="t-llegar">
+  <div class="llegar__mapa" data-kit-mapa data-lat="-34.6570395" data-lng="-54.1958819" data-zoom="16" data-nombre="Posada del Corumbá" data-direccion="Calle 63 esq. 60, Playa Serena, La Paloma" data-globo-alto="66" data-filtro="saturate(.75)">
+    <template data-kit-mapa-pin><svg class="pin" width="58" height="68" viewBox="0 0 58 68" aria-hidden="true"><path d="M29 68L18 52H40Z" fill="#fff"/><circle cx="29" cy="29" r="29" fill="#fff"/><use href="#iso" x="4" y="4" width="50" height="50" color="#FF6600"/></svg></template>
+  </div>
+  <div class="llegar__txt">
+    <h2 id="t-llegar" class="rv">Calle 63<br>esquina 60</h2>
+    <p class="llegar__dir">Playa Serena, La Paloma, Rocha, Uruguay</p>
+    <dl>
+      <div><dt>Llegada</dt><dd>desde las 14:00</dd></div>
+      <div><dt>Salida</dt><dd>[HORARIO A CONFIRMAR]</dd></div>
+      <div><dt>En auto</dt><dd>cochera por apart</dd></div>
+      <div><dt>En ómnibus</dt><dd>hasta la terminal de La Paloma</dd></div>
+    </dl>
+    <div class="llegar__acc">
+      <a class="gota gota--grande" href="https://wa.me/59899177061" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="enlace" href="https://www.google.com/maps/place/?q=place_id:ChIJIZfaO56cdJUR4vd7qUqP0G8" target="_blank" rel="noopener">Abrir en Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <svg aria-hidden="true"><use href="#iso"/></svg>
+  <p class="pie__nombre">Posada del Corumbá</p>
+  <ul>
+    <li><a href="https://wa.me/59899177061" target="_blank" rel="noopener">WhatsApp +598 99 177 061</a></li>
+    <li><a href="tel:+59844797607">Teléfono +598 4479 7607</a></li>
+    <li><a href="mailto:info@posadadelcorumba.com">info@posadadelcorumba.com</a></li>
+    <li><a href="https://www.instagram.com/posadadelcorumba/" target="_blank" rel="noopener">@posadadelcorumba</a></li>
+  </ul>
+  <p class="pie__credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<div class="visor" data-visor hidden role="dialog" aria-modal="true" aria-label="Fotos">
+  <div class="visor__barra"><span class="visor__tit" data-visor-tit></span><span class="visor__cont" data-visor-cont></span><button type="button" class="visor__x" data-visor-x aria-label="Cerrar fotos">×</button></div>
+  <div class="visor__pista" data-visor-pista></div>
+  <button type="button" class="visor__flecha visor__flecha--ant" data-visor-ant aria-label="Foto anterior">‹</button>
+  <button type="button" class="visor__flecha visor__flecha--sig" data-visor-sig aria-label="Foto siguiente">›</button>
+  <div class="visor__pie" data-visor-pie></div>
+</div>
+<script type="module" src="js/corumba.js?v=1"></script>
+</body>
+</html>

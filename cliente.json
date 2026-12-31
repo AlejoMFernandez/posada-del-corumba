@@ -1,0 +1,183 @@
+{
+  "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+  "id": "posada-del-corumba",
+  "nombre": "Posada del Corumbá",
+  "pais": "UY",
+  "idioma": "es",
+  "modo": "demo",
+  "whatsapp": "59899177061",
+  "instagram": "posadadelcorumba",
+  "prefijoPedido": "CO",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  },
+  "marca": {
+    "logo": "img/logo.png",
+    "logoPanel": "img/logo-claro.png",
+    "favicon": "img/favicon.png",
+    "logoClaro": "img/logo-claro.png",
+    "isotipo": "",
+    "colores": {
+      "fondo": "#EFEBF2",
+      "superficie": "#FFFFFF",
+      "texto": "#241F1C",
+      "primario": "#241F1C",
+      "acento": "#FF6600",
+      "borde": "#D8D2DC"
+    },
+    "fuentes": {
+      "titulos": "'Alegreya Sans', sans-serif",
+      "texto": "'Hind', system-ui, sans-serif",
+      "googleFonts": ""
+    },
+    "estilo": {
+      "forma": "redondeada",
+      "sombra": "suave",
+      "borde": "1px",
+      "mayusculas": false
+    }
+  },
+  "modulos": {
+    "carta": false,
+    "carrito": false,
+    "reservas": false,
+    "estadias": true,
+    "admin": true,
+    "cartaQR": false
+  },
+  "horarios": {
+    "lun": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "mar": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "mie": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "jue": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "vie": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "sab": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ],
+    "dom": [
+      [
+        "00:00",
+        "23:30"
+      ]
+    ]
+  },
+  "pagos": {},
+  "textos": {
+    "estTitulo": "Tus datos y listo",
+    "estHabitacion": "Dónde dormís",
+    "estWA": "¡Hola! Quiero reservar en la posada: {habitacion}, del {llegada} al {salida} ({noches} noches, {huespedes} personas). Alojamiento: {total}. Soy {nombre}. Código {codigo}.",
+    "comentario": "Comentario (ropa blanca, cuna, lo que necesiten)",
+    "estHuespedes": "Personas",
+    "estPedida": "¡Listo, ya casi están!",
+    "estPedidaSub": "Pedido {codigo}: {habitacion}, {llegada} → {salida}. Te respondemos por WhatsApp para confirmar.",
+    "sinPrecio": "a confirmar",
+    "estHorarios": "Llegada desde las {desde}",
+    "estConsultarWA": "Mandar por WhatsApp",
+    "estBase": "Verano y fechas sin tarifa"
+  },
+  "estadias": {
+    "habitaciones": [
+      {
+        "id": "duplex",
+        "nombre": "Dúplex",
+        "descripcion": "43 m² · dos dormitorios y parrillero",
+        "capacidad": 5,
+        "foto": "img/u/duplex-1-s.webp"
+      },
+      {
+        "id": "mono",
+        "nombre": "Monoambiente",
+        "descripcion": "35 m² · dos terrazas y barbacoa",
+        "capacidad": 3,
+        "foto": "img/u/mono-1-s.webp"
+      },
+      {
+        "id": "esquina",
+        "nombre": "Apart de la Esquina",
+        "descripcion": "43 m² · galería, jardín y estufa a leña",
+        "capacidad": 4,
+        "foto": "img/u/esquina-1-s.webp"
+      }
+    ],
+    "tarifas": {
+      "base": {
+        "duplex": null,
+        "mono": null,
+        "esquina": null
+      },
+      "temporadas": [
+        {
+          "id": "baja",
+          "nombre": "Otoño a primavera",
+          "desde": "04-12",
+          "hasta": "11-30",
+          "precios": {
+            "duplex": 65,
+            "mono": 55,
+            "esquina": 75
+          }
+        },
+        {
+          "id": "fiestas",
+          "nombre": "Fiestas y enero",
+          "desde": "12-22",
+          "hasta": "01-31",
+          "precios": {
+            "duplex": null,
+            "mono": null,
+            "esquina": null
+          }
+        },
+        {
+          "id": "febrero",
+          "nombre": "Febrero y Carnaval",
+          "desde": "02-01",
+          "hasta": "03-04",
+          "precios": {
+            "duplex": null,
+            "mono": null,
+            "esquina": null
+          }
+        }
+      ]
+    },
+    "sena": 0,
+    "minNoches": 1,
+    "maxNoches": 30,
+    "diasAdelante": 365,
+    "checkin": [
+      "14:00",
+      "22:00"
+    ],
+    "checkout": "10:00"
+  }
+}
